@@ -1,4 +1,5 @@
 const lastDropUrl = import.meta.env.VITE_LAST_DROP_URL || 'https://last-drop-1g02.onrender.com';
+const mindBattleUrl = import.meta.env.VITE_MIND_BATTLE_URL || (import.meta.env.DEV ? 'http://localhost:3002' : '');
 
 export const games = [
   {
@@ -8,6 +9,15 @@ export const games = [
     description: 'A battle of timing and restraint. Pour more than your opponent to take the round — every drop you spend is gone.',
     thumbnail: '/images/last-drop.svg',
     url: lastDropUrl,
+    status: 'Available now',
+  },
+  {
+    id: 'mind-battle',
+    name: 'Mind Battle',
+    genre: 'Logic · Head-to-head',
+    description: 'A private battle of deduction. Hide a four-digit number, read the clues, and outguess your opponent.',
+    thumbnail: '/images/mind-battle.svg',
+    url: mindBattleUrl || '#',
     status: 'Available now',
   },
 ];

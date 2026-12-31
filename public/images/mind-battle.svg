@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Mind Battle">
+  <rect width="800" height="600" fill="#080B10"/>
+  <g fill="none" stroke="#568CFF" stroke-width="2" opacity=".45">
+    <circle cx="400" cy="300" r="220"/>
+    <circle cx="400" cy="300" r="150"/>
+  </g>
+  <g fill="#121820" stroke="#A5B4FC" stroke-width="3">
+    <rect x="188" y="210" width="96" height="180" rx="12"/>
+    <rect x="304" y="210" width="96" height="180" rx="12"/>
+    <rect x="420" y="210" width="96" height="180" rx="12"/>
+    <rect x="536" y="210" width="96" height="180" rx="12"/>
+  </g>
+  <g fill="#F1F5F9" font-family="Georgia,serif" font-size="72" text-anchor="middle">
+    <text x="236" y="330">1</text><text x="352" y="330">8</text><text x="468" y="330">4</text><text x="584" y="330">2</text>
+  </g>
+  <path d="M328 448h144" stroke="#568CFF" stroke-width="4"/>
+</svg>
