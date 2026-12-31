@@ -2,6 +2,8 @@ const lastDropUrl = import.meta.env.VITE_LAST_DROP_URL
   || (import.meta.env.DEV ? 'http://localhost:5173' : 'https://last-drop-1g02.onrender.com');
 const mindBattleUrl = import.meta.env.VITE_MIND_BATTLE_URL
   || (import.meta.env.DEV ? 'http://localhost:3002' : 'https://mind-battle-lfrl.onrender.com');
+const splitSecondUrl = import.meta.env.VITE_SPLIT_SECOND_URL
+  || (import.meta.env.DEV ? 'http://localhost:5175' : '');
 
 export const games = [
   {
@@ -21,5 +23,14 @@ export const games = [
     thumbnail: '/images/mind-battle.svg',
     url: mindBattleUrl,
     status: 'Available now',
+  },
+  {
+    id: 'split-second',
+    name: 'Split Second',
+    genre: 'Timing · Party multiplayer',
+    description: 'Trust your internal clock. Challenge your friends to survive, estimate, or hit the exact moment.',
+    thumbnail: '/split-second.svg',
+    url: splitSecondUrl,
+    status: splitSecondUrl ? 'Available now' : 'Deployment pending',
   },
 ];

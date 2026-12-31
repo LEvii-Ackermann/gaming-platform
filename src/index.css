@@ -224,6 +224,15 @@ h1 em {
   background: #191d19;
 }
 
+.game-card-unavailable { cursor: default; }
+.game-card-unavailable:hover { transform: none; border-color: rgba(235, 236, 228, .13); background: #161917; }
+.game-card-unavailable:hover .game-art-image { transform: none; }
+.game-card-unavailable .availability > span { background: #c3a46b; }
+.game-card-unavailable .play-link { color: #8d958c; }
+.game-card-unavailable:hover .play-link { color: #8d958c; }
+.game-card-unavailable .play-arrow { opacity: .48; }
+.game-card-unavailable:hover .play-arrow { transform: none; border-color: rgba(237, 236, 231, .2); background: transparent; }
+
 .game-card:focus-visible, .header-link:focus-visible, .wordmark:focus-visible, .footer-brand:focus-visible {
   outline: 2px solid var(--green);
   outline-offset: 4px;

@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="30" y1="0" x2="610" y2="400" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1A241C"/>
+      <stop offset="1" stop-color="#080B09"/>
+    </linearGradient>
+    <linearGradient id="button" x1="312" y1="254" x2="312" y2="345" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D2FF74"/>
+      <stop offset=".52" stop-color="#A8EF36"/>
+      <stop offset="1" stop-color="#689D19"/>
+    </linearGradient>
+    <filter id="glow" x="156" y="58" width="328" height="141" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="9"/>
+    </filter>
+  </defs>
+  <rect width="640" height="400" rx="26" fill="url(#bg)"/>
+  <rect x="69" y="44" width="502" height="312" rx="26" fill="#121A14" stroke="#394639" stroke-width="2"/>
+  <rect x="91" y="64" width="458" height="154" rx="15" fill="#070D08" stroke="#34442F" stroke-width="2"/>
+  <rect x="110" y="83" width="420" height="117" rx="10" fill="#091009"/>
+  <g filter="url(#glow)" opacity=".55" fill="#B7FF3C">
+    <path d="M153 104h47l-7 8h-33l-7-8Zm-8 9 6 6-4 30-7 5-6-5 4-30 7-6Zm61 0 7 6-4 30-7 5-6-5 4-30 6-6Zm-70 45 7-6 7 6-4 29-7 6-7-6 4-29Zm63 0 7-6 7 6-4 29-7 6-7-6 4-29Zm-53 34h40l7 8h-54l7-8Z"/>
+    <path d="M239 104h48l-8 8h-32l-8-8Zm-7 9 6 6-4 30-7 5-7-5 5-30 7-6Zm63 0 7 6-4 30-7 5-7-5 4-30 7-6Zm-72 45 7-6 7 6-4 29-7 6-7-6 4-29Zm64 0 7-6 7 6-4 29-7 6-7-6 4-29Zm-53 34h40l8 8h-56l8-8Z"/>
+    <path d="M325 104h48l-8 8h-32l-8-8Zm-7 9 6 6-4 30-7 5-7-5 5-30 7-6Zm63 0 7 6-4 30-7 5-7-5 4-30 7-6Zm-72 45 7-6 7 6-4 29-7 6-7-6 4-29Zm64 0 7-6 7 6-4 29-7 6-7-6 4-29Zm-53 34h40l8 8h-56l8-8Z"/>
+    <path d="M411 104h48l-8 8h-32l-8-8Zm-7 9 6 6-4 30-7 5-7-5 5-30 7-6Zm63 0 7 6-4 30-7 5-7-5 4-30 7-6Zm-72 45 7-6 7 6-4 29-7 6-7-6 4-29Zm64 0 7-6 7 6-4 29-7 6-7-6 4-29Zm-53 34h40l8 8h-56l8-8Z"/>
+  </g>
+  <g fill="#B7FF3C">
+    <rect x="155" y="105" width="46" height="8" rx="4"/>
+    <rect x="148" y="112" width="8" height="35" rx="4"/>
+    <rect x="199" y="112" width="8" height="35" rx="4"/>
+    <rect x="148" y="153" width="8" height="35" rx="4"/>
+    <rect x="199" y="153" width="8" height="35" rx="4"/>
+    <rect x="155" y="188" width="46" height="8" rx="4"/>
+    <rect x="242" y="105" width="46" height="8" rx="4"/>
+    <rect x="235" y="112" width="8" height="35" rx="4"/>
+    <rect x="286" y="112" width="8" height="35" rx="4"/>
+    <rect x="242" y="148" width="46" height="8" rx="4"/>
+    <rect x="235" y="153" width="8" height="35" rx="4"/>
+    <rect x="286" y="153" width="8" height="35" rx="4"/>
+    <rect x="242" y="188" width="46" height="8" rx="4"/>
+    <rect x="329" y="105" width="46" height="8" rx="4"/>
+    <rect x="322" y="112" width="8" height="35" rx="4"/>
+    <rect x="373" y="112" width="8" height="35" rx="4"/>
+    <rect x="329" y="148" width="46" height="8" rx="4"/>
+    <rect x="322" y="153" width="8" height="35" rx="4"/>
+    <rect x="373" y="153" width="8" height="35" rx="4"/>
+    <rect x="329" y="188" width="46" height="8" rx="4"/>
+    <rect x="416" y="105" width="46" height="8" rx="4"/>
+    <rect x="409" y="112" width="8" height="35" rx="4"/>
+    <rect x="460" y="112" width="8" height="35" rx="4"/>
+    <rect x="409" y="153" width="8" height="35" rx="4"/>
+    <rect x="460" y="153" width="8" height="35" rx="4"/>
+    <rect x="416" y="188" width="46" height="8" rx="4"/>
+  </g>
+  <circle cx="221" cy="145" r="4" fill="#B7FF3C"/>
+  <circle cx="221" cy="173" r="4" fill="#B7FF3C"/>
+  <circle cx="308" cy="145" r="4" fill="#B7FF3C"/>
+  <circle cx="308" cy="173" r="4" fill="#B7FF3C"/>
+  <ellipse cx="320" cy="311" rx="60" ry="38" fill="#080C08" stroke="#34412F" stroke-width="8"/>
+  <ellipse cx="320" cy="301" rx="47" ry="40" fill="url(#button)" stroke="#82B529" stroke-width="4"/>
+  <path d="M291 287c14-13 36-16 54-7" stroke="#EFFFCF" stroke-linecap="round" stroke-opacity=".5" stroke-width="5"/>
+  <text x="320" y="91" fill="#74866E" font-family="monospace" font-size="10" letter-spacing="3" text-anchor="middle">SS-01 / PRECISION UNIT</text>
+  <text x="320" y="371" fill="#A3B398" font-family="monospace" font-size="12" font-weight="700" letter-spacing="4" text-anchor="middle">SPLIT SECOND</text>
+</svg>

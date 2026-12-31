@@ -10,8 +10,14 @@ function ArrowIcon() {
 }
 
 function GameCard({ game, index }) {
+  const CardElement = game.url ? 'a' : 'article';
   return (
-    <a className="game-card group" href={game.url} target="_self" aria-label={`Play ${game.name}`}>
+    <CardElement
+      className={`game-card group ${game.url ? '' : 'game-card-unavailable'}`}
+      {...(game.url ? { href: game.url, target: '_self' } : {})}
+      aria-label={game.url ? `Play ${game.name}` : `${game.name} is coming soon`}
+      aria-disabled={!game.url}
+    >
       <div className="game-art">
         <img src={game.thumbnail} alt="" className="game-art-image" />
         <span className="art-index">0{index + 1}</span>
@@ -24,15 +30,16 @@ function GameCard({ game, index }) {
           <p className="game-description">{game.description}</p>
         </div>
         <span className="play-link">
-          <span>Play game</span>
+          <span>{game.url ? 'Play game' : 'Coming soon'}</span>
           <span className="play-arrow"><ArrowIcon /></span>
         </span>
       </div>
-    </a>
+    </CardElement>
   );
 }
 
 export default function App() {
+  const availableCount = games.filter((game) => Boolean(game.url)).length;
   return (
     <main className="min-h-screen">
       <header className="site-header">
@@ -54,10 +61,10 @@ export default function App() {
             Distinct ideas, made to be played. Find your next favorite in a growing collection of original games.
           </p>
         </div>
-        <div className="collection-note" aria-label={`${games.length} game available`}>
+        <div className="collection-note" aria-label={`${games.length} games in the collection`}>
           <span className="note-number">{String(games.length).padStart(2, '0')}</span>
           <span className="note-rule" />
-          <span className="note-label">Available<br />to play</span>
+          <span className="note-label">Games in<br />collection</span>
         </div>
         <div className="intro-orbit" aria-hidden="true">
           <span className="orbit orbit-one" />
@@ -72,7 +79,7 @@ export default function App() {
             <p className="eyebrow">The collection</p>
             <h2 id="catalogue-title">Choose your game</h2>
           </div>
-          <span className="collection-count">{String(games.length).padStart(2, '0')} <span>/</span> AVAILABLE</span>
+          <span className="collection-count">{String(availableCount).padStart(2, '0')} <span>/</span> AVAILABLE</span>
         </div>
         <div className="game-grid">
           {games.map((game, index) => <GameCard key={game.id} game={game} index={index} />)}
