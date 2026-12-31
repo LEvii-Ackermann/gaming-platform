@@ -11,7 +11,7 @@ function ArrowIcon() {
 
 function GameCard({ game, index }) {
   return (
-    <a className="game-card group" href={game.url} aria-label={`Play ${game.name}`}>
+    <a className="game-card group" href={game.url} target="_self" aria-label={`Play ${game.name}`}>
       <div className="game-art">
         <img src={game.thumbnail} alt="" className="game-art-image" />
         <span className="art-index">0{index + 1}</span>

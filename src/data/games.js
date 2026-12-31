@@ -1,5 +1,7 @@
-const lastDropUrl = import.meta.env.VITE_LAST_DROP_URL || 'https://last-drop-1g02.onrender.com';
-const mindBattleUrl = import.meta.env.VITE_MIND_BATTLE_URL || (import.meta.env.DEV ? 'http://localhost:3002' : '');
+const lastDropUrl = import.meta.env.VITE_LAST_DROP_URL
+  || (import.meta.env.DEV ? 'http://localhost:5173' : 'https://last-drop-1g02.onrender.com');
+const mindBattleUrl = import.meta.env.VITE_MIND_BATTLE_URL
+  || (import.meta.env.DEV ? 'http://localhost:3002' : 'https://mind-battle-lfrl.onrender.com');
 
 export const games = [
   {
@@ -17,7 +19,7 @@ export const games = [
     genre: 'Logic · Head-to-head',
     description: 'A private battle of deduction. Hide a four-digit number, read the clues, and outguess your opponent.',
     thumbnail: '/images/mind-battle.svg',
-    url: mindBattleUrl || '#',
+    url: mindBattleUrl,
     status: 'Available now',
   },
 ];
