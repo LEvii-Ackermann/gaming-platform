@@ -4,6 +4,8 @@ const mindBattleUrl = import.meta.env.VITE_MIND_BATTLE_URL
   || (import.meta.env.DEV ? 'http://localhost:3002' : 'https://mind-battle-lfrl.onrender.com');
 const splitSecondUrl = import.meta.env.VITE_SPLIT_SECOND_URL
   || (import.meta.env.DEV ? 'http://localhost:5175' : '');
+const shiftThreeUrl = import.meta.env.VITE_SHIFT_THREE_URL
+  || 'https://shift-three.onrender.com/';
 
 export const games = [
   {
@@ -32,5 +34,14 @@ export const games = [
     thumbnail: '/split-second.svg',
     url: splitSecondUrl,
     status: splitSecondUrl ? 'Available now' : 'Deployment pending',
+  },
+  {
+    id: 'shift-three',
+    name: 'Shift Three',
+    genre: 'Strategy · Teamwork',
+    description: 'A strategic twist on Tic-Tac-Toe. Place your pieces, relocate them and outsmart your opponents to form three in a row.',
+    thumbnail: '/images/shift-three.svg',
+    url: shiftThreeUrl,
+    status: 'Available now',
   },
 ];

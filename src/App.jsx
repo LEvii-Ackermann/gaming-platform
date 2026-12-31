@@ -13,7 +13,7 @@ function GameCard({ game, index }) {
   const CardElement = game.url ? 'a' : 'article';
   return (
     <CardElement
-      className={`game-card group ${game.url ? '' : 'game-card-unavailable'}`}
+      className={`game-card game-${game.id} group ${game.url ? '' : 'game-card-unavailable'}`}
       {...(game.url ? { href: game.url, target: '_self' } : {})}
       aria-label={game.url ? `Play ${game.name}` : `${game.name} is coming soon`}
       aria-disabled={!game.url}

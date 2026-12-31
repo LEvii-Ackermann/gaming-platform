@@ -314,6 +314,9 @@ h1 em {
 
 .game-card:hover .play-link { color: var(--green); }
 
+.game-shift-three:hover { border-color: rgba(235, 153, 101, .55); }
+.game-shift-three:hover .play-link { color: #eba06e; }
+
 .play-arrow {
   width: 32px;
   height: 32px;
@@ -326,6 +329,7 @@ h1 em {
 }
 
 .game-card:hover .play-arrow { transform: translateX(2px); border-color: rgba(182, 196, 160, .5); background: rgba(182, 196, 160, .08); }
+.game-shift-three:hover .play-arrow { border-color: rgba(235, 153, 101, .55); background: rgba(235, 153, 101, .08); color: #eba06e; }
 
 .site-footer {
   min-height: 75px;
@@ -341,7 +345,7 @@ h1 em {
 .footer-status { display: flex; align-items: center; gap: 8px; color: #969a92; font-size: 10px; }
 
 @media (min-width: 1000px) {
-  .game-grid { grid-template-columns: minmax(450px, 1fr) minmax(250px, .7fr); }
+  .game-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
 @media (max-width: 700px) {
